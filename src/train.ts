@@ -1,12 +1,34 @@
+// Q - TASK
+// Shunday function yozing, u 2 ta parametrga ega bo'lib
+// birinchisi object, ikkinchisi string bo'lsin. Agar qabul qilinayotgan ikkinchi string, objectning biror bir propertysiga mos kelsa, 'true', aks holda mos kelmasa 'false' qaytarsin.
+//MASALAN: hasProperty({ name: "BMW", model: "M3" }, "model"); return true; Ushbu misolda, 'model' string, objectning propertysiga mos kelganligi uchun 'true' natijani qaytarmoqda
+
+function hasProperty(obj: Record<string, any>, key: string): boolean {
+    return key in obj;
+}
+
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model")); // true
+console.log(hasProperty({ name: "BMW", model: "M3" }, "year"));  // false
+
+
+
+
+/*
+Traditional Frontend Development => SSR(Admin)=> EJS
+Modern Frontend Development   => SPA(Users) => REACT
+
+*/
+
+
 // P - TASK
 // Parametr sifatida yagona object qabul qiladigan function yozing.
 // Qabul qilingan objectni nested array sifatida convert qilib qaytarsin. MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
 
-function objectToArray(obj: Record<string, unknown>): [string, unknown][] {
-    return Object.entries(obj);
-}
+// function objectToArray(obj: Record<string, unknown>): [string, unknown][] {
+//     return Object.entries(obj);
+// }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+// console.log(objectToArray({ a: 10, b: 20 }));
 
 
 
